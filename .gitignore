@@ -1,0 +1,39 @@
+# Python
+.venv/
+.venv_clean/
+__pycache__/
+*.py[cod]
+
+# Editor
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.bak
+*.tmp
+
+# Build output
+build/
+dist/
+*.spec
+*.exe
+*.zip
+
+# Local user data
+*.db
+settings.json
+
+# Secrets
+.env
+.env.*
+*.key
+
+# Local AI models
+*.gguf
+*.safetensors
+*.onnx
+models/
+
+# Diagnostic files
+diagnostic*.zip
